@@ -25,14 +25,13 @@
   </a>
 
   <br/><br/>
-  <!-- Navigation -->
   <p align="center">
-    <a href="#-about-me"><b>About</b></a> &nbsp;•&nbsp;
+    <a href="#-live"><b>Live</b></a> &nbsp;•&nbsp;
+    <a href="#-pick-your-mode"><b>Pick your mode</b></a> &nbsp;•&nbsp;
     <a href="#-featured-work"><b>Featured Work</b></a> &nbsp;•&nbsp;
+    <a href="#-tech-orbit"><b>Tech Orbit</b></a> &nbsp;•&nbsp;
+    <a href="#-contribution-city"><b>Contribution City</b></a> &nbsp;•&nbsp;
     <a href="#-more-builds"><b>More Builds</b></a> &nbsp;•&nbsp;
-    <a href="#-tech-stack"><b>Tech Stack</b></a> &nbsp;•&nbsp;
-    <a href="#-activity"><b>Activity</b></a> &nbsp;•&nbsp;
-    <a href="#-journey"><b>Journey</b></a> &nbsp;•&nbsp;
     <a href="#-connect"><b>Connect</b></a>
   </p>
 
@@ -40,11 +39,71 @@
 
 ---
 
-### ⚡ About Me
+### 📡 Live
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/main/assets/about.svg" width="100%" alt="whoami: Harshit Saini, AI & Full Stack Developer. B.Tech CSE (AI & ML) at KIET, ex-Frontend Intern at DecodeLabs, building RepoMind." />
+  <img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/main/assets/live.svg" width="100%" alt="Live stats: contributions in the last 12 months, streaks, public repos, last 26 weeks of activity and languages. Refreshed daily by GitHub Actions." />
+  <br/><sub>Not a screenshot. A GitHub Action rebuilds this panel from my real activity every day.</sub>
 </div>
+
+---
+
+### 🎛 Pick your mode
+
+<sub>Three ways to read this profile. Click one.</sub>
+
+<details>
+<summary><b>👔 &nbsp;Recruiter mode</b> &nbsp;·&nbsp; the 30-second version</summary>
+<br/>
+
+| | |
+| :-- | :-- |
+| **Who** | AI & Full Stack Developer · B.Tech CSE (AI & ML) at KIET Group of Institutions |
+| **Looking for** | AI/ML and full-stack roles, internships |
+| **Shipped** | [RepoMind](https://repomind-o0i2.onrender.com) (chat with any GitHub repo) · [ResumeScore](https://ai-resume-score-nine.vercel.app) (AI resume screening) · [StockSim](https://skill-wallet-project-nu.vercel.app) |
+| **Experience** | Frontend Engineering Intern at DecodeLabs (SpendWise, AI Learning Hub) |
+| **Strongest at** | Python · FastAPI · React · LLM apps (Gemini, Groq) · retrieval / RAG · scikit-learn & PyTorch |
+| **Certified** | AWS Academy Graduate, ML Foundations · MongoDB Certified |
+| **Reach me** | [harshitsaini1705@gmail.com](mailto:harshitsaini1705@gmail.com) |
+
+</details>
+
+<details>
+<summary><b>🧑‍💻 &nbsp;Engineer mode</b> &nbsp;·&nbsp; how RepoMind actually works</summary>
+<br/>
+
+```mermaid
+flowchart LR
+  U([GitHub URL]) --> G{SSRF-safe<br/>URL guard} --> C[Clone + parse]
+  C --> K[Chunk by symbol]
+  K --> F[(SQLite FTS5<br/>BM25)]
+  K --> V[(ChromaDB<br/>vectors)]
+  Q([Question]) --> H[Hybrid retrieval<br/>RRF fusion]
+  F --> H
+  V --> H
+  H --> L[Gemini]
+  L --> X{Citation verifier<br/>file:line must exist}
+  X --> A([Answer + sources])
+```
+
+- **Hybrid retrieval:** BM25 keyword hits and vector hits merged with Reciprocal Rank Fusion, so exact names and fuzzy intent both land.
+- **No hallucinated sources:** every `file:line` citation is checked against the indexed code before it reaches you.
+- **Hardened:** SSRF and path-traversal guards, rate limiting, per-browser private chats, non-root Docker image.
+- **Tested:** 149 backend tests. [Read the code →](https://github.com/HarshitSaini111/Repomind)
+
+</details>
+
+<details>
+<summary><b>🤖 &nbsp;AI mode</b> &nbsp;·&nbsp; don't read my code, ask it</summary>
+<br/>
+
+1. Open **[RepoMind](https://repomind-o0i2.onrender.com)** (free tier: the first load can take ~a minute to wake up).
+2. Paste `https://github.com/HarshitSaini111/Repomind`.
+3. Ask: *"How does it verify citations?"* or *"Walk me through the indexing pipeline."*
+
+You get an answer grounded in my code, with links to the exact lines. The project explains itself.
+
+</details>
 
 ---
 
@@ -69,6 +128,28 @@
 
 ---
 
+### 🪐 Tech Orbit
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/main/assets/orbit.svg" width="100%" alt="Animated orbit of my tech stack. Inner ring: Python, PyTorch, TensorFlow, scikit-learn, Hugging Face, Gemini. Middle ring: React, TypeScript, JavaScript, Vite, Tailwind, Redux, Node.js. Outer ring: FastAPI, Express, MongoDB, PostgreSQL, SQLite, Docker, Git, GitHub Actions, Vercel, Render, Linux." />
+</div>
+
+---
+
+### 🏙 Contribution City
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/main/profile-3d-contrib/profile-mono.svg" width="100%" alt="My contribution calendar as a 3D city, with language and activity breakdowns" />
+  <br/><br/>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/output/github-snake-dark.svg" width="100%" alt="A snake eating my GitHub contribution graph" />
+</picture>
+</div>
+
+---
+
 ### 🧩 More Builds
 
 <div align="center">
@@ -81,51 +162,6 @@
 <a href="https://github.com/HarshitSaini111/Deep_Learning"><img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/main/assets/projects/deeplearning.svg" width="49%" alt="Deep Learning Labs" /></a>
 
 <sub>Every card links to its repo. <a href="https://github.com/HarshitSaini111?tab=repositories">See all repositories →</a></sub>
-
-</div>
-
----
-
-### 🧰 Tech Stack
-
-<div align="center">
-
-<b>AI · ML · NLP</b><br/>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,scikitlearn&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn" />
-<br/><sub>BERT · Hugging Face Transformers · Groq · Gemini · Pandas · NumPy · Jupyter</sub>
-
-<br/><br/>
-
-<b>Frontend</b><br/>
-<img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,redux,html,css&theme=dark" alt="React, TypeScript, JavaScript, Vite, Tailwind, Redux, HTML, CSS" />
-
-<br/><br/>
-
-<b>Backend & Data</b><br/>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,java,mongodb,mysql,postgres,sqlite&theme=dark" alt="FastAPI, Node.js, Express, Java, MongoDB, MySQL, PostgreSQL, SQLite" />
-
-<br/><br/>
-
-<b>Cloud & Tooling</b><br/>
-<img src="https://skillicons.dev/icons?i=docker,aws,vercel,git,github,githubactions,postman,linux&theme=dark" alt="Docker, AWS, Vercel, Git, GitHub, GitHub Actions, Postman, Linux" />
-
-</div>
-
----
-
-### 📈 Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=HarshitSaini111&theme=dark&hide_border=true&background=09090B&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=A1A1AA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A&stroke=27272A" width="100%" alt="GitHub contribution streak" />
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/output/github-snake-dark.svg" width="100%" alt="A snake eating my GitHub contribution graph" />
-</picture>
 
 </div>
 
