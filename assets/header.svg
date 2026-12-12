@@ -2,32 +2,32 @@
   <defs>
     <!-- Dark Obsidian Canvas Gradient -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f1018" />
-      <stop offset="50%" stop-color="#0b0b12" />
-      <stop offset="100%" stop-color="#07080b" />
+      <stop offset="0%" stop-color="#0E0E14" />
+      <stop offset="50%" stop-color="#0A0A0F" />
+      <stop offset="100%" stop-color="#07070A" />
     </linearGradient>
 
     <!-- Metallic Platinum Title Gradient -->
     <linearGradient id="monoTitle" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="35%" stop-color="#e9d5ff" />
-      <stop offset="70%" stop-color="#a78bfa" />
-      <stop offset="100%" stop-color="#22d3ee" />
+      <stop offset="40%" stop-color="#EEF0FF" />
+      <stop offset="75%" stop-color="#C7D2FE" />
+      <stop offset="100%" stop-color="#A5B4FC" />
     </linearGradient>
 
     <!-- Subtle Edge Platinum Glow -->
     <linearGradient id="edgeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#27272a" stop-opacity="0" />
-      <stop offset="30%" stop-color="#8b5cf6" />
-      <stop offset="50%" stop-color="#f472b6" />
-      <stop offset="70%" stop-color="#22d3ee" />
+      <stop offset="30%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#C7D2FE" />
+      <stop offset="70%" stop-color="#4F46E5" />
       <stop offset="100%" stop-color="#27272a" stop-opacity="0" />
     </linearGradient>
 
     <!-- Subtle Radial Glow in Center -->
     <radialGradient id="centerGlow" cx="50%" cy="40%" r="55%">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22" />
-      <stop offset="60%" stop-color="#22d3ee" stop-opacity="0.04" />
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.02" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </radialGradient>
 
@@ -82,8 +82,8 @@
   <g transform="translate(45, 28)">
     <!-- Pill 1: Status -->
     <rect x="0" y="0" width="225" height="28" rx="14" fill="url(#chipBg)" stroke="#3f3f46" stroke-width="1" />
-    <circle class="dot-pulse" cx="16" cy="14" r="4" fill="#34d399" />
-    <text x="28" y="18" fill="#a1a1aa" class="text-mono">STATUS: <tspan fill="#34d399" font-weight="700">ACTIVE &amp; BUILDING</tspan></text>
+    <circle class="dot-pulse" cx="16" cy="14" r="4" fill="#86EFAC" />
+    <text x="28" y="18" fill="#a1a1aa" class="text-mono">STATUS: <tspan fill="#86EFAC" font-weight="700">ACTIVE &amp; BUILDING</tspan></text>
 
     <!-- Pill 2: Education -->
     <rect x="237" y="0" width="250" height="28" rx="14" fill="url(#chipBg)" stroke="#3f3f46" stroke-width="1" />
@@ -95,7 +95,7 @@
 
     <!-- Pill 4: Terminal Mode -->
     <rect x="746" y="0" width="209" height="28" rx="14" fill="url(#chipBg)" stroke="#3f3f46" stroke-width="1" />
-    <text x="760" y="18" fill="#22d3ee" class="text-mono">&gt; harshit.init()<tspan fill="#71717a">_</tspan></text>
+    <text x="760" y="18" fill="#A5B4FC" class="text-mono">&gt; harshit.init()<tspan fill="#71717a">_</tspan></text>
   </g>
 
   <!-- Hero Title Section -->
@@ -107,7 +107,7 @@
 
     <!-- Subtitle -->
     <text x="2" y="32" fill="#a1a1aa" font-size="13.5" class="subtitle-clean">
-      AI &amp; FULL STACK DEVELOPER <tspan fill="#f472b6">•</tspan> SYSTEMS ARCHITECT
+      AI &amp; FULL STACK DEVELOPER <tspan fill="#A5B4FC">•</tspan> SYSTEMS ARCHITECT
     </text>
 
     <!-- Description -->

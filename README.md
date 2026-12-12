@@ -9,19 +9,19 @@
 
   <!-- Dynamic Typing SVG (Monochrome Silver/White) -->
   <a href="https://github.com/HarshitSaini111">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=A78BFA&center=true&vCenter=true&random=false&width=750&lines=AI+%26+Full+Stack+Developer+%E2%AC%A1;Full-Stack+Web+Developer+(MERN+%2B+Python)+%E2%AC%A2;Fine-Tuning+BERT+%26+Transformer+Models+%E2%97%88;Architect+of+ResumeScore+(FastAPI+%2B+React)+%E2%9C%A7;B.Tech+CSE+(AI+%26+ML)+%40+KIET+Group+of+Institutions+%E2%97%86" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=C7D2FE&center=true&vCenter=true&random=false&width=750&lines=AI+%26+Full+Stack+Developer+%E2%AC%A1;Full-Stack+Web+Developer+(MERN+%2B+Python)+%E2%AC%A2;Fine-Tuning+BERT+%26+Transformer+Models+%E2%97%88;Architect+of+ResumeScore+(FastAPI+%2B+React)+%E2%9C%A7;B.Tech+CSE+(AI+%26+ML)+%40+KIET+Group+of+Institutions+%E2%97%86" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
   <!-- Stealth Status Badges -->
   <a href="https://github.com/HarshitSaini111">
-    <img src="https://komarev.com/ghpvc/?username=HarshitSaini111&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=HarshitSaini111&label=Profile%20Views&color=4F46E5&style=for-the-badge" alt="Profile Views" />
   </a>
-  <img src="https://img.shields.io/badge/Status-Active%20%26%20Building-059669?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=18181b" alt="Status" />
-  <img src="https://img.shields.io/badge/Location-India-db2777?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=18181b" alt="Location" />
+  <img src="https://img.shields.io/badge/Status-Active%20%26%20Building-16161F?style=for-the-badge&logo=codeforces&logoColor=C7D2FE&labelColor=16161F" alt="Status" />
+  <img src="https://img.shields.io/badge/Location-India-16161F?style=for-the-badge&logo=googlemaps&logoColor=C7D2FE&labelColor=16161F" alt="Location" />
   <a href="mailto:harshitsaini1705@gmail.com">
-    <img src="https://img.shields.io/badge/Email-harshitsaini1705%40gmail.com-0891b2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=18181b" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-harshitsaini1705%40gmail.com-16161F?style=for-the-badge&logo=gmail&logoColor=C7D2FE&labelColor=16161F" alt="Email" />
   </a>
 
   <br/><br/>
@@ -113,23 +113,23 @@ You get an answer grounded in my code, with links to the exact lines. The projec
 
 <a href="https://github.com/HarshitSaini111/Repomind"><img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/main/assets/projects/repomind.svg" width="100%" alt="RepoMind: talk to any public GitHub repository, with verified file:line citations" /></a>
 
-<a href="https://repomind-o0i2.onrender.com"><img src="https://img.shields.io/badge/Try%20it%20live-0891b2?style=for-the-badge&logo=render&logoColor=white" alt="Try RepoMind live" /></a>
-<a href="https://github.com/HarshitSaini111/Repomind"><img src="https://img.shields.io/badge/Source-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="RepoMind source" /></a>
+<a href="https://repomind-o0i2.onrender.com"><img src="https://img.shields.io/badge/Try%20it%20live-4F46E5?style=for-the-badge&logo=render&logoColor=white" alt="Try RepoMind live" /></a>
+<a href="https://github.com/HarshitSaini111/Repomind"><img src="https://img.shields.io/badge/Source-16161F?style=for-the-badge&logo=github&logoColor=C7D2FE" alt="RepoMind source" /></a>
 
 <br/><br/>
 
 <a href="https://github.com/HarshitSaini111/AckForge"><img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/main/assets/projects/ackforge.svg" width="100%" alt="AckForge: finds the bugs AI agents hit when MCP tools run together" /></a>
 
-<a href="https://github.com/HarshitSaini111/AckForge"><img src="https://img.shields.io/badge/Source-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="AckForge source" /></a>
-<a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/Model%20Context%20Protocol-1f2937?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" /></a>
+<a href="https://github.com/HarshitSaini111/AckForge"><img src="https://img.shields.io/badge/Source-16161F?style=for-the-badge&logo=github&logoColor=C7D2FE" alt="AckForge source" /></a>
+<a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/Model%20Context%20Protocol-16161F?style=for-the-badge&logo=modelcontextprotocol&logoColor=C7D2FE" alt="Model Context Protocol" /></a>
 
 <br/><br/>
 
 <a href="https://github.com/HarshitSaini111/AI_Resume_score"><img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/main/assets/projects/resumescore.svg" width="100%" alt="ResumeScore: AI resume screening against any job description" /></a>
 
-<a href="https://ai-resume-score-nine.vercel.app"><img src="https://img.shields.io/badge/Try%20it%20live-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="Try ResumeScore live" /></a>
-<a href="https://ai-resume-score-08ih.onrender.com/docs"><img src="https://img.shields.io/badge/API%20docs-1f2937?style=for-the-badge&logo=fastapi&logoColor=white" alt="ResumeScore API docs" /></a>
-<a href="https://github.com/HarshitSaini111/AI_Resume_score"><img src="https://img.shields.io/badge/Source-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="ResumeScore source" /></a>
+<a href="https://ai-resume-score-nine.vercel.app"><img src="https://img.shields.io/badge/Try%20it%20live-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Try ResumeScore live" /></a>
+<a href="https://ai-resume-score-08ih.onrender.com/docs"><img src="https://img.shields.io/badge/API%20docs-16161F?style=for-the-badge&logo=fastapi&logoColor=C7D2FE" alt="ResumeScore API docs" /></a>
+<a href="https://github.com/HarshitSaini111/AI_Resume_score"><img src="https://img.shields.io/badge/Source-16161F?style=for-the-badge&logo=github&logoColor=C7D2FE" alt="ResumeScore source" /></a>
 
 </div>
 
@@ -210,10 +210,10 @@ Open to AI/ML and full-stack roles, internships and interesting collaborations.
 
 <br/>
 
-<a href="mailto:harshitsaini1705@gmail.com"><img src="https://img.shields.io/badge/Email-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/HarshitSaini111"><img src="https://img.shields.io/badge/GitHub-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://repomind-o0i2.onrender.com"><img src="https://img.shields.io/badge/RepoMind-Live-0891b2?style=for-the-badge&logo=render&logoColor=white&labelColor=1f2937" alt="RepoMind live" /></a>
-<a href="https://ai-resume-score-nine.vercel.app"><img src="https://img.shields.io/badge/ResumeScore-Live-059669?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1f2937" alt="ResumeScore live" /></a>
+<a href="mailto:harshitsaini1705@gmail.com"><img src="https://img.shields.io/badge/Email-16161F?style=for-the-badge&logo=gmail&logoColor=C7D2FE" alt="Email" /></a>
+<a href="https://github.com/HarshitSaini111"><img src="https://img.shields.io/badge/GitHub-16161F?style=for-the-badge&logo=github&logoColor=C7D2FE" alt="GitHub" /></a>
+<a href="https://repomind-o0i2.onrender.com"><img src="https://img.shields.io/badge/RepoMind-Live-4F46E5?style=for-the-badge&logo=render&logoColor=white&labelColor=16161F" alt="RepoMind live" /></a>
+<a href="https://ai-resume-score-nine.vercel.app"><img src="https://img.shields.io/badge/ResumeScore-Live-4F46E5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=16161F" alt="ResumeScore live" /></a>
 
 <br/><br/>
 

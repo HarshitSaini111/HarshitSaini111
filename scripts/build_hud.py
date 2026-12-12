@@ -78,38 +78,38 @@ def render(user, repos, days, now):
 
     W, H = 1000, 384
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
-         '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#110f1f"/><stop offset="1" stop-color="#05060a"/></linearGradient><linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#f472b6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><radialGradient id="aur"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".28"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>'
+         '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E0E14"/><stop offset="1" stop-color="#07070A"/></linearGradient><linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#C7D2FE"/><stop offset="1" stop-color="#A5B4FC"/></linearGradient><radialGradient id="aur"><stop offset="0" stop-color="#6366F1" stop-opacity=".14"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>'
          '<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" fill-opacity=".025"/></pattern>'
-         '<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".10"/></linearGradient></defs>',
-         f'<rect width="{W}" height="{H}" rx="16" fill="url(#bg)"/><rect width="{W}" height="{H}" rx="16" fill="url(#scan)"/>',
+         '<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A5B4FC" stop-opacity="0"/><stop offset="1" stop-color="#A5B4FC" stop-opacity=".06"/></linearGradient></defs>',
+         f'<rect width="{W}" height="{H}" rx="16" fill="url(#bg)"/>',
          f'<circle cx="{W-120}" cy="40" r="260" fill="url(#aur)"><animate attributeName="cx" values="{W-120};{W-260};{W-120}" dur="10s" repeatCount="indefinite"/></circle>',
          f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="16" fill="none" stroke="#27272a"/>',
          # scanning beam
-         f'<rect x="1" y="-60" width="{W-2}" height="60" fill="url(#beam)"><animate attributeName="y" values="-60;{H}" dur="5s" repeatCount="indefinite"/></rect>']
+         f'<rect x="1" y="-60" width="{W-2}" height="60" fill="url(#beam)" opacity=".5"><animate attributeName="y" values="-60;{H}" dur="8s" repeatCount="indefinite"/></rect>']
     # corner brackets
     for x, y, dx, dy in ((14, 14, 1, 1), (W-14, 14, -1, 1), (14, H-14, 1, -1), (W-14, H-14, -1, -1)):
-        s.append(f'<path d="M{x} {y+16*dy}V{y}H{x+16*dx}" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-opacity=".8"/>')
+        s.append(f'<path d="M{x} {y+16*dy}V{y}H{x+16*dx}" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-opacity=".18"/>')
     s.append(f'<text x="36" y="48" font-family="{MONO}" font-size="13" font-weight="700" fill="url(#brand)" letter-spacing="3">HARSHIT://LIVE</text>')
-    s.append(f'<circle cx="204" cy="44" r="4" fill="#34d399"><animate attributeName="opacity" values="1;.15;1" dur="1.2s" repeatCount="indefinite"/></circle>'
-             f'<text x="215" y="48" font-family="{MONO}" font-size="11" fill="#34d399" letter-spacing="1">ONLINE</text>')
+    s.append(f'<circle cx="204" cy="44" r="4" fill="#86EFAC"><animate attributeName="opacity" values="1;.15;1" dur="1.2s" repeatCount="indefinite"/></circle>'
+             f'<text x="215" y="48" font-family="{MONO}" font-size="11" fill="#86EFAC" letter-spacing="1">ONLINE</text>')
     s.append(f'<text x="{W-36}" y="48" font-family="{MONO}" font-size="11" fill="#71717a" text-anchor="end">auto-synced {now:%d %b %Y · %H:%M} UTC · github actions</text>')
-    s.append(f'<rect x="36" y="64" width="{W-72}" height="1.5" fill="url(#brand)" opacity=".6"/>')
+    s.append(f'<rect x="36" y="64" width="{W-72}" height="1" fill="#ffffff" opacity=".08"/>')
 
     tiles = [(f"{total}", "contributions · last 12 months"), (f"{cur}d", "current streak"),
              (f"{best}d", "longest streak"), (f"{len(own)}", "public repositories")]
-    tint = ["#a78bfa", "#f472b6", "#fbbf24", "#22d3ee"]
+    tint = ["#C7D2FE", "#C7D2FE", "#C7D2FE", "#C7D2FE"]
     for i, (v, k) in enumerate(tiles):
         x = 36 + i * 237; c = tint[i]
-        s.append(f'<g>{fade(.2 + i * .15)}<rect x="{x}" y="84" width="221" height="92" rx="12" fill="{c}" fill-opacity=".07" stroke="{c}" stroke-opacity=".35"/>'
-                 f'<rect x="{x}" y="84" width="4" height="92" rx="2" fill="{c}"/>'
-                 f'<text x="{x+20}" y="134" font-family="{SANS}" font-size="38" font-weight="800" fill="{c}" letter-spacing="-1">{X(v)}</text>'
+        s.append(f'<g>{fade(.2 + i * .15)}<rect x="{x}" y="84" width="221" height="92" rx="12" fill="#ffffff" fill-opacity=".025" stroke="#ffffff" stroke-opacity=".08"/>'
+                 f'<rect x="{x+20}" y="84" width="28" height="2" rx="1" fill="#A5B4FC"/>'
+                 f'<text x="{x+20}" y="134" font-family="{SANS}" font-size="38" font-weight="700" fill="url(#brand)" letter-spacing="-1">{X(v)}</text>'
                  f'<text x="{x+20}" y="160" font-family="{MONO}" font-size="11" fill="#71717a">{X(k)}</text></g>')
 
     # mini heatmap: last 26 weeks, wave-in by column
     s.append(f'<text x="36" y="210" font-family="{MONO}" font-size="11" fill="#71717a" letter-spacing="2">LAST 26 WEEKS</text>')
     recent = days[-26 * 7:]
     mx = max([n for _, n in recent] + [1])
-    shades = ["#1c1b2e", "#4c1d95", "#7c3aed", "#c084fc", "#22d3ee"]
+    shades = ["#16161F", "#312E81", "#4F46E5", "#818CF8", "#C7D2FE"]
     for i, (d, n) in enumerate(recent):
         col, row = divmod(i, 7)
         lvl = 0 if n == 0 else min(4, 1 + int(3 * n / mx))
@@ -124,14 +124,14 @@ def render(user, repos, days, now):
         y = 224 + i * 20
         w = 300 * n / top
         s.append(f'<text x="{lx}" y="{y+10}" font-family="{MONO}" font-size="11" fill="#d4d4d8">{X(name[:16])}</text>'
-                 f'<rect x="{lx+128}" y="{y+1}" width="300" height="10" rx="5" fill="#1c1b2e"/>'
-                 f'<rect x="{lx+128}" y="{y+1}" width="{w:.0f}" height="10" rx="5" fill="{LANG_COLORS.get(name, "#a78bfa")}">'
+                 f'<rect x="{lx+128}" y="{y+1}" width="300" height="10" rx="5" fill="#16161F"/>'
+                 f'<rect x="{lx+128}" y="{y+1}" width="{w:.0f}" height="10" rx="5" fill="#A5B4FC" fill-opacity="{1 - i * .16:.2f}">'
                  f'<animate attributeName="width" values="0;0;{w:.0f}" keyTimes="0;.3;1" dur="1.6s" fill="freeze"/></rect>'
                  f'<text x="{lx+460}" y="{y+10}" font-family="{MONO}" font-size="11" fill="#71717a" text-anchor="end">{n}</text>')
     if latest:
         s.append(f'<text x="36" y="{H-22}" font-family="{MONO}" font-size="11.5" fill="#a1a1aa">'
-                 f'<tspan fill="#71717a">last push →</tspan> <tspan fill="#22d3ee">{X(latest["name"])}</tspan> · {ago(latest["pushed_at"], now)}'
-                 f'<tspan fill="#71717a">  ·  busiest day: </tspan><tspan fill="#f472b6">{busiest}</tspan></text>')
+                 f'<tspan fill="#71717a">last push →</tspan> <tspan fill="#E0E7FF">{X(latest["name"])}</tspan> · {ago(latest["pushed_at"], now)}'
+                 f'<tspan fill="#71717a">  ·  busiest day: </tspan><tspan fill="#E0E7FF">{busiest}</tspan></text>')
     s.append("</svg>")
     return "\n".join(s)
 
