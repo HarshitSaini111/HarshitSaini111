@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09090b"/><stop offset="1" stop-color="#020202"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#27272a" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#27272a" stop-opacity="0"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect width="480" height="220" rx="16" fill="url(#bg)"/>
+<rect width="480" height="220" rx="16" fill="url(#grid)"/>
+<rect x=".5" y=".5" width="479" height="219" rx="16" fill="none" stroke="#27272a"/>
+<rect x="40" y="0" width="400" height="1.5" fill="url(#edge)"><animate attributeName="opacity" values=".35;1;.35" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="-300" y="0" width="300" height="220" fill="url(#sheen)"><animate attributeName="x" values="-300;780" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="26" y="26" width="44" height="44" rx="11" fill="#18181b" stroke="#3f3f46"/>
+<text x="48" y="56" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">♥</text>
+<text x="84" y="47" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#fff" letter-spacing="-.3">Heart Disease Predictor</text>
+<text x="84" y="66" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#71717a">github.com/HarshitSaini111</text>
+<text x="26" y="112" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#d4d4d8">Clinical decision model on patient biometrics</text>
+<text x="26" y="134" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#a1a1aa">(cholesterol, BP, ECG) for early risk screening.</text>
+<rect x="26" y="170" width="104" height="24" rx="12.0" fill="#18181b" stroke="#3f3f46"/>
+<text x="78" y="186.0" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#d4d4d8" text-anchor="middle">scikit-learn</text>
+<rect x="138" y="170" width="42" height="24" rx="12.0" fill="#18181b" stroke="#3f3f46"/>
+<text x="159" y="186.0" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#d4d4d8" text-anchor="middle">EDA</text>
+<rect x="188" y="170" width="63" height="24" rx="12.0" fill="#18181b" stroke="#3f3f46"/>
+<text x="220" y="186.0" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#d4d4d8" text-anchor="middle">Python</text>
+</svg>

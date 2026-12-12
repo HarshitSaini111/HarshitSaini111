@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09090b"/><stop offset="1" stop-color="#020202"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#27272a" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#27272a" stop-opacity="0"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect width="1000" height="300" rx="16" fill="url(#bg)"/>
+<rect width="1000" height="300" rx="16" fill="url(#grid)"/>
+<rect x=".5" y=".5" width="999" height="299" rx="16" fill="none" stroke="#27272a"/>
+<rect x="40" y="0" width="920" height="1.5" fill="url(#edge)"><animate attributeName="opacity" values=".35;1;.35" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="-300" y="0" width="300" height="300" fill="url(#sheen)"><animate attributeName="x" values="-300;1300" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="36" y="34" width="132" height="24" rx="12" fill="#ffffff"/><text x="102" y="50" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#09090b" text-anchor="middle" letter-spacing="1">NEW · FLAGSHIP</text>
+<text x="34" y="106" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-1">RepoMind</text>
+<text x="36" y="136" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#a1a1aa">Talk to any public GitHub repository.</text>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.444;1" dur="0.90s" fill="freeze"/><rect x="36" y="162" width="8" height="8" rx="2" fill="#ffffff"/><text x="54" y="171" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#e4e4e7">Hybrid search: SQLite FTS5 (BM25) + ChromaDB vectors</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.600;1" dur="1.25s" fill="freeze"/><rect x="36" y="188" width="8" height="8" rx="2" fill="#ffffff"/><text x="54" y="197" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#e4e4e7">Gemini answers with server-verified file:line citations</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.688;1" dur="1.60s" fill="freeze"/><rect x="36" y="214" width="8" height="8" rx="2" fill="#ffffff"/><text x="54" y="223" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" fill="#e4e4e7">7 workspaces · 149 tests · hardened against SSRF &amp; injection</text></g>
+<rect x="36" y="252" width="72" height="26" rx="13.0" fill="#18181b" stroke="#3f3f46"/>
+<text x="72" y="269.1" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#d4d4d8" text-anchor="middle">FastAPI</text>
+<rect x="116" y="252" width="58" height="26" rx="13.0" fill="#18181b" stroke="#3f3f46"/>
+<text x="145" y="269.1" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#d4d4d8" text-anchor="middle">React</text>
+<rect x="182" y="252" width="65" height="26" rx="13.0" fill="#18181b" stroke="#3f3f46"/>
+<text x="214" y="269.1" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#d4d4d8" text-anchor="middle">Gemini</text>
+<rect x="254" y="252" width="79" height="26" rx="13.0" fill="#18181b" stroke="#3f3f46"/>
+<text x="294" y="269.1" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#d4d4d8" text-anchor="middle">ChromaDB</text>
+<rect x="341" y="252" width="65" height="26" rx="13.0" fill="#18181b" stroke="#3f3f46"/>
+<text x="374" y="269.1" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#d4d4d8" text-anchor="middle">Docker</text>
+<g transform="translate(560 30)">
+<rect width="410" height="240" rx="12" fill="#0b0b0d" stroke="#3f3f46"/>
+<path d="M0 12a12 12 0 0 1 12-12h386a12 12 0 0 1 12 12v18H0z" fill="#141416"/>
+<circle cx="16" cy="15" r="4" fill="#52525b"/><circle cx="30" cy="15" r="4" fill="#52525b"/><circle cx="44" cy="15" r="4" fill="#52525b"/>
+<text x="205" y="19" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#71717a" text-anchor="middle">repomind · pallets/itsdangerous</text>
+<rect x="170" y="42" width="226" height="28" rx="10" fill="#1c1c1f" stroke="#3f3f46"/>
+<text x="182" y="60" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#fff">How does token expiry work?</text>
+<g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.2;.3;1" dur="3s" fill="freeze"/>
+<rect x="14" y="82" width="382" height="58" rx="10" fill="#111113" stroke="#27272a"/>
+<text x="26" y="104" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e4e4e7"><tspan font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" fill="#fff">unsign()</tspan> checks the timestamp age and</text>
+<text x="26" y="124" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e4e4e7">raises <tspan font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" fill="#fff">SignatureExpired</tspan> past max_age.</text></g>
+<g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.45;.55;1" dur="3s" fill="freeze"/>
+<rect x="14" y="150" width="150" height="22" rx="7" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".6"><animate attributeName="fill-opacity" values=".05;.22;.05" dur="1.8s" repeatCount="indefinite"/></rect>
+<text x="24" y="165" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#fff">timed.py  L138–L154</text>
+<text x="176" y="165" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#a1a1aa">✓ verified</text></g>
+<rect x="14" y="182" width="382" height="46" rx="8" fill="#060607" stroke="#27272a"/>
+<rect x="14" y="190" width="382" height="30" fill="#fff" fill-opacity=".09"><animate attributeName="width" values="0;0;382" keyTimes="0;.6;.8" dur="3s" fill="freeze"/></rect>
+<text x="24" y="201" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8"><tspan fill="#71717a">138 </tspan>if max_age is not None:</text>
+<text x="24" y="216" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8"><tspan fill="#71717a">139 </tspan>    age = self.get_timestamp() - ts_int</text>
+</g>
+</svg>
