@@ -3,9 +3,9 @@
   "fileName": "profile-mono.svg",
   "backgroundColor": "#09090b",
   "foregroundColor": "#f4f4f5",
-  "strongColor": "#ef4444",
+  "strongColor": "#fb7185",
   "weakColor": "#71717a",
-  "radarColor": "#fca5a5",
+  "radarColor": "#fecdd3",
   "growingAnimation": true,
-  "contribColors": ["#161012", "#450a0a", "#7f1d1d", "#dc2626", "#ef4444"]
+  "contribColors": ["#141215", "#3b1019", "#6d192b", "#be123c", "#fb7185"]
 }

@@ -36,7 +36,7 @@
   </a>
   <br/>
   <a href="https://repomind-o0i2.onrender.com">
-    <img src="https://img.shields.io/badge/Try%20Live-Render-dc2626?style=for-the-badge&logo=render&logoColor=white&labelColor=09090b" alt="Try RepoMind Live" />
+    <img src="https://img.shields.io/badge/Try%20Live-Render-9f1239?style=for-the-badge&logo=render&logoColor=white&labelColor=09090b" alt="Try RepoMind Live" />
   </a>
   <a href="https://github.com/HarshitSaini111/Repomind">
     <img src="https://img.shields.io/badge/Source%20Code-GitHub-18181b?style=for-the-badge&logo=github&logoColor=white&labelColor=09090b" alt="RepoMind Source" />
@@ -50,7 +50,7 @@
   </a>
   <br/>
   <a href="https://github.com/HarshitSaini111/AckForge">
-    <img src="https://img.shields.io/badge/Source%20Code-GitHub-dc2626?style=for-the-badge&logo=github&logoColor=white&labelColor=09090b" alt="AckForge Source" />
+    <img src="https://img.shields.io/badge/Source%20Code-GitHub-9f1239?style=for-the-badge&logo=github&logoColor=white&labelColor=09090b" alt="AckForge Source" />
   </a>
   <a href="https://modelcontextprotocol.io">
     <img src="https://img.shields.io/badge/Model%20Context%20Protocol-MCP-18181b?style=for-the-badge&logo=modelcontextprotocol&logoColor=white&labelColor=09090b" alt="MCP" />
@@ -64,7 +64,7 @@
   </a>
   <br/>
   <a href="https://ai-resume-score-nine.vercel.app">
-    <img src="https://img.shields.io/badge/Try%20Live-Vercel-dc2626?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090b" alt="Try ResumeScore Live" />
+    <img src="https://img.shields.io/badge/Try%20Live-Vercel-9f1239?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090b" alt="Try ResumeScore Live" />
   </a>
   <a href="https://ai-resume-score-08ih.onrender.com/docs">
     <img src="https://img.shields.io/badge/API%20Docs-FastAPI-18181b?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=09090b" alt="ResumeScore API Docs" />
@@ -126,16 +126,16 @@
 <div align="center">
 
   <a href="mailto:harshitsaini1705@gmail.com">
-    <img src="https://img.shields.io/badge/Email-harshitsaini1705%40gmail.com-dc2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090b" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-harshitsaini1705%40gmail.com-9f1239?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090b" alt="Email" />
   </a>
   <a href="https://repomind-o0i2.onrender.com">
-    <img src="https://img.shields.io/badge/RepoMind-Live-dc2626?style=for-the-badge&logo=render&logoColor=white&labelColor=09090b" alt="RepoMind Live" />
+    <img src="https://img.shields.io/badge/RepoMind-Live-9f1239?style=for-the-badge&logo=render&logoColor=white&labelColor=09090b" alt="RepoMind Live" />
   </a>
   <a href="https://ai-resume-score-nine.vercel.app">
-    <img src="https://img.shields.io/badge/ResumeScore-Live-dc2626?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090b" alt="ResumeScore Live" />
+    <img src="https://img.shields.io/badge/ResumeScore-Live-9f1239?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090b" alt="ResumeScore Live" />
   </a>
   <a href="https://komarev.com/ghpvc/?username=HarshitSaini111">
-    <img src="https://komarev.com/ghpvc/?username=HarshitSaini111&label=Views&color=dc2626&style=for-the-badge" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=HarshitSaini111&label=Views&color=9f1239&style=for-the-badge" alt="Profile Views" />
   </a>
 
   <br/><br/>
