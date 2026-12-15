@@ -2,10 +2,10 @@
   "type": "normal",
   "fileName": "profile-mono.svg",
   "backgroundColor": "#09090b",
-  "foregroundColor": "#f4f4f5",
-  "strongColor": "#ef4444",
+  "foregroundColor": "#ffffff",
+  "strongColor": "#ffffff",
   "weakColor": "#71717a",
-  "radarColor": "#fca5a5",
+  "radarColor": "#d4d4d8",
   "growingAnimation": true,
-  "contribColors": ["#161012", "#450a0a", "#7f1d1d", "#dc2626", "#ef4444"]
+  "contribColors": ["#141418", "#27272a", "#52525b", "#a1a1aa", "#ffffff"]
 }
