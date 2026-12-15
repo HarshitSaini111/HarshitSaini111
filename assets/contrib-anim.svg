@@ -8,7 +8,7 @@
 <rect x="4" y="11" width="10" height="10" rx="2" fill="#ef4444"/>
 <text x="22" y="21" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#f4f4f5">contributions</text>
 <text x="148" y="21" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#71717a">gh contrib --animate</text>
-<text x="980" y="21" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#71717a" text-anchor="end"><tspan fill="#fca5a5">176</tspan> total  ·  <tspan fill="#fca5a5">21</tspan> active wks  ·  peak <tspan fill="#ef4444">47/wk</tspan></text>
+<text x="980" y="21" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#71717a" text-anchor="end"><tspan fill="#fca5a5">177</tspan> total  ·  <tspan fill="#fca5a5">21</tspan> active wks  ·  peak <tspan fill="#ef4444">48/wk</tspan></text>
 <g clip-path="url(#cclip)"><rect x="0" y="34" width="1000" height="242" fill="url(#cbg)"/>
 <rect x="-120" y="34" width="120" height="242" fill="url(#scanBeam)"><animate attributeName="x" values="-120;1120" dur="4.8s" repeatCount="indefinite"/></rect></g>
 <rect x="0.5" y="34.5" width="999" height="241" rx="11.5" fill="none" stroke="#2d1417"/>
@@ -24,10 +24,10 @@
 <rect x="179.2" y="126" width="11" height="4" rx="1.5" fill="#181214"/>
 <rect x="196.8" y="120" width="11" height="10" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;10" keyTimes="0;1" begin="0.144s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;120" keyTimes="0;1" begin="0.144s" dur="0.7s" fill="freeze"/></rect>
 <rect x="214.4" y="112" width="11" height="18" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;18" keyTimes="0;1" begin="0.162s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;112" keyTimes="0;1" begin="0.162s" dur="0.7s" fill="freeze"/></rect>
-<rect x="232.0" y="118" width="11" height="12" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;12" keyTimes="0;1" begin="0.18s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;118" keyTimes="0;1" begin="0.18s" dur="0.7s" fill="freeze"/></rect>
+<rect x="232.0" y="119" width="11" height="11" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;11" keyTimes="0;1" begin="0.18s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;119" keyTimes="0;1" begin="0.18s" dur="0.7s" fill="freeze"/></rect>
 <rect x="249.6" y="122" width="11" height="8" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;8" keyTimes="0;1" begin="0.198s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;122" keyTimes="0;1" begin="0.198s" dur="0.7s" fill="freeze"/></rect>
 <rect x="267.2" y="122" width="11" height="8" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;8" keyTimes="0;1" begin="0.216s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;122" keyTimes="0;1" begin="0.216s" dur="0.7s" fill="freeze"/></rect>
-<rect x="284.8" y="118" width="11" height="12" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;12" keyTimes="0;1" begin="0.234s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;118" keyTimes="0;1" begin="0.234s" dur="0.7s" fill="freeze"/></rect>
+<rect x="284.8" y="119" width="11" height="11" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;11" keyTimes="0;1" begin="0.234s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;119" keyTimes="0;1" begin="0.234s" dur="0.7s" fill="freeze"/></rect>
 <rect x="302.4" y="126" width="11" height="4" rx="1.5" fill="#181214"/>
 <rect x="320.0" y="122" width="11" height="8" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;8" keyTimes="0;1" begin="0.27s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;122" keyTimes="0;1" begin="0.27s" dur="0.7s" fill="freeze"/></rect>
 <rect x="337.6" y="126" width="11" height="4" rx="1.5" fill="#181214"/>
@@ -58,8 +58,7 @@
 <rect x="777.6" y="120" width="11" height="10" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;10" keyTimes="0;1" begin="0.738s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;120" keyTimes="0;1" begin="0.738s" dur="0.7s" fill="freeze"/></rect>
 <rect x="795.2" y="122" width="11" height="8" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;8" keyTimes="0;1" begin="0.756s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;122" keyTimes="0;1" begin="0.756s" dur="0.7s" fill="freeze"/></rect>
 <rect x="812.8" y="126" width="11" height="4" rx="1.5" fill="#181214"/>
-<rect x="830.4" y="90" width="11" height="40" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;40" keyTimes="0;1" begin="0.792s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;90" keyTimes="0;1" begin="0.792s" dur="0.7s" fill="freeze"/></rect>
-<circle cx="835.9" cy="85" r="2.2" fill="#ef4444"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="0.792s" repeatCount="indefinite"/></circle>
+<rect x="830.4" y="91" width="11" height="39" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;39" keyTimes="0;1" begin="0.792s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;91" keyTimes="0;1" begin="0.792s" dur="0.7s" fill="freeze"/></rect>
 <rect x="848.0" y="126" width="11" height="4" rx="1.5" fill="#181214"/>
 <rect x="865.6" y="126" width="11" height="4" rx="1.5" fill="#181214"/>
 <rect x="883.2" y="122" width="11" height="8" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;8" keyTimes="0;1" begin="0.846s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;122" keyTimes="0;1" begin="0.846s" dur="0.7s" fill="freeze"/></rect>
