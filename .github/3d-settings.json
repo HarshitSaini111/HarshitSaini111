@@ -1,11 +1,11 @@
 {
   "type": "normal",
   "fileName": "profile-mono.svg",
-  "backgroundColor": "#0b0b12",
-  "foregroundColor": "#e9d5ff",
-  "strongColor": "#22d3ee",
-  "weakColor": "#8b8ba7",
-  "radarColor": "#a78bfa",
+  "backgroundColor": "#09090b",
+  "foregroundColor": "#f4f4f5",
+  "strongColor": "#ef4444",
+  "weakColor": "#71717a",
+  "radarColor": "#fca5a5",
   "growingAnimation": true,
-  "contribColors": ["#1c1b2e", "#4c1d95", "#7c3aed", "#c084fc", "#22d3ee"]
+  "contribColors": ["#161012", "#450a0a", "#7f1d1d", "#dc2626", "#ef4444"]
 }

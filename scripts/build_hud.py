@@ -279,6 +279,123 @@ def render_streak(days):
     return "\n".join(s)
 
 
+def render_contrib_anim(days):
+    """Animated crimson contribution skyline + wave matrix + sweeping scanner."""
+    W, H = 1000, 276
+    total = sum(n for _, n in days)
+    if days:
+        first_dt = dt.date.fromisoformat(days[0][0])
+        sun_offset = (first_dt.weekday() + 1) % 7
+        padded = [("", 0)] * sun_offset + days
+    else:
+        padded = []
+
+    total_cols = (len(padded) + 6) // 7
+    if total_cols > 52:
+        padded = padded[(total_cols - 52) * 7 :]
+        total_cols = 52
+
+    # Weekly totals for skyline
+    weekly = []
+    for col in range(total_cols):
+        chunk = padded[col * 7 : (col + 1) * 7]
+        weekly.append(sum(n for _, n in chunk))
+    max_wk = max(weekly + [1])
+    active_wks = sum(1 for w in weekly if w > 0)
+
+    s = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+        "<defs>",
+        '<linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">'
+        '<stop offset="0" stop-color="#0e090a"/><stop offset="1" stop-color="#070709"/></linearGradient>',
+        '<linearGradient id="barGrad" x1="0" y1="1" x2="0" y2="0">'
+        '<stop offset="0" stop-color="#450a0a"/><stop offset=".6" stop-color="#dc2626"/><stop offset="1" stop-color="#fca5a5"/></linearGradient>',
+        '<linearGradient id="scanBeam" x1="0" y1="0" x2="1" y2="0">'
+        '<stop offset="0" stop-color="#ef4444" stop-opacity="0"/>'
+        '<stop offset=".5" stop-color="#ef4444" stop-opacity=".14"/>'
+        '<stop offset="1" stop-color="#ef4444" stop-opacity="0"/></linearGradient>',
+        f'<clipPath id="cclip"><rect x="0" y="34" width="{W}" height="{H-34}" rx="12"/></clipPath>',
+        "</defs>",
+        '<rect x="4" y="11" width="10" height="10" rx="2" fill="#ef4444"/>',
+        f'<text x="22" y="21" font-family="{MONO}" font-size="14" font-weight="700" fill="#f4f4f5">contributions</text>',
+        f'<text x="148" y="21" font-family="{MONO}" font-size="12.5" fill="#71717a">gh contrib --animate</text>',
+        f'<text x="980" y="21" font-family="{MONO}" font-size="12" fill="#71717a" text-anchor="end">'
+        f'<tspan fill="#fca5a5">{total}</tspan> total  ·  '
+        f'<tspan fill="#fca5a5">{active_wks}</tspan> active wks  ·  '
+        f'peak <tspan fill="#ef4444">{max_wk}/wk</tspan></text>',
+        f'<g clip-path="url(#cclip)"><rect x="0" y="34" width="{W}" height="{H-34}" fill="url(#cbg)"/>',
+        f'<rect x="-120" y="34" width="120" height="{H-34}" fill="url(#scanBeam)">'
+        f'<animate attributeName="x" values="-120;{W+120}" dur="4.8s" repeatCount="indefinite"/></rect></g>',
+        f'<rect x="0.5" y="34.5" width="{W-1}" height="{H-35}" rx="11.5" fill="none" stroke="#2d1417"/>',
+        f'<text x="34" y="56" font-family="{MONO}" font-size="10.5" fill="#71717a" letter-spacing="1.5">WEEKLY VELOCITY</text>',
+        f'<line x1="34" y1="132" x2="966" y2="132" stroke="#261315"/>',
+    ]
+
+    x0, step_x = 56, 17.6
+    # Weekly skyline bars rising from y=130
+    for col, wsum in enumerate(weekly):
+        bx = x0 + col * step_x
+        bh = 4 if wsum == 0 else max(8, int(round(62 * (wsum / max_wk) ** 0.75)))
+        by = 130 - bh
+        delay = round(0.018 * col, 3)
+        if wsum == 0:
+            s.append(f'<rect x="{bx:.1f}" y="126" width="11" height="4" rx="1.5" fill="#181214"/>')
+        else:
+            s.append(
+                f'<rect x="{bx:.1f}" y="{by}" width="11" height="{bh}" rx="2" fill="url(#barGrad)">'
+                f'<animate attributeName="height" values="0;{bh}" keyTimes="0;1" begin="{delay}s" dur="0.7s" fill="freeze"/>'
+                f'<animate attributeName="y" values="130;{by}" keyTimes="0;1" begin="{delay}s" dur="0.7s" fill="freeze"/>'
+                "</rect>"
+            )
+            if wsum >= max_wk * 0.55:
+                s.append(
+                    f'<circle cx="{bx+5.5:.1f}" cy="{by-5}" r="2.2" fill="#ef4444">'
+                    f'<animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="{delay}s" repeatCount="indefinite"/></circle>'
+                )
+
+    # Bottom daily wave matrix
+    y0, step_y, sq = 152, 14.5, 11.5
+    for row, lbl in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        s.append(
+            f'<text x="44" y="{y0 + row * step_y + 9}" font-family="{MONO}" font-size="10" fill="#71717a" text-anchor="end">{lbl}</text>'
+        )
+
+    mx_val = max([n for _, n in padded] + [1])
+    shades = ["#141418", "#450a0a", "#7f1d1d", "#dc2626", "#ef4444"]
+    comet_pts = []
+    for i, (d_str, n) in enumerate(padded):
+        if not d_str:
+            continue
+        col, row = divmod(i, 7)
+        lvl = 0 if n == 0 else min(4, 1 + int(3 * n / mx_val))
+        x = x0 + col * step_x
+        y = y0 + row * step_y
+        if n > 0 and row in (1, 3, 5) and col % 3 == 0:
+            comet_pts.append((x + sq / 2, y + sq / 2))
+        if lvl >= 3:
+            dur = round(1.8 + (col % 5) * 0.35, 2)
+            s.append(
+                f'<rect x="{x:.1f}" y="{y:.1f}" width="{sq}" height="{sq}" rx="2.5" fill="{shades[lvl]}">'
+                f'<animate attributeName="opacity" values="1;.55;1" dur="{dur}s" repeatCount="indefinite"/></rect>'
+            )
+        else:
+            s.append(
+                f'<rect x="{x:.1f}" y="{y:.1f}" width="{sq}" height="{sq}" rx="2.5" fill="{shades[lvl]}"/>'
+            )
+
+    # Glowing crimson comet gliding through active contribution cells
+    if len(comet_pts) >= 4:
+        path_d = "M" + " L".join(f"{px:.1f} {py:.1f}" for px, py in comet_pts)
+        s.append(
+            f'<path d="{path_d}" fill="none" stroke="#ef4444" stroke-opacity=".18" stroke-width="1.5" stroke-dasharray="4 4"/>'
+            f'<circle r="4.5" fill="#fca5a5"><animateMotion path="{path_d}" dur="6.5s" repeatCount="indefinite"/></circle>'
+            f'<circle r="9" fill="#ef4444" fill-opacity=".28"><animateMotion path="{path_d}" dur="6.5s" repeatCount="indefinite"/></circle>'
+        )
+
+    s.append("</svg>")
+    return "\n".join(s)
+
+
 def main():
     repos = get(f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner")
     own = [r for r in repos if not r["fork"]]
@@ -295,13 +412,16 @@ def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     stats_path = os.path.join(OUT_DIR, "stats.svg")
     streak_path = os.path.join(OUT_DIR, "streak.svg")
+    contrib_path = os.path.join(OUT_DIR, "contrib-anim.svg")
     with open(stats_path, "w") as f:
         f.write(render_stats(total_contribs, prs, issues, len(own), best, lang_totals))
     with open(streak_path, "w") as f:
         f.write(render_streak(days))
+    with open(contrib_path, "w") as f:
+        f.write(render_contrib_anim(days))
 
     print(
-        f"wrote {stats_path} & {streak_path}: "
+        f"wrote {stats_path}, {streak_path} & {contrib_path}: "
         f"{total_contribs} contribs, {prs} PRs, {issues} issues, {len(own)} repos, best={best}d"
     )
 
