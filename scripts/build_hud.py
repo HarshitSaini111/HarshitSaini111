@@ -15,14 +15,14 @@ USER = os.environ.get("PROFILE_USER", "HarshitSaini111")
 OUT_DIR = sys.argv[1] if len(sys.argv) > 1 else "assets"
 MONO = "JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace"
 
-# Pure Black & White / Monochrome Platinum waffle palette
+# Crimson + monochrome waffle palette matching the dark red README theme
 WAFFLE_COLORS = [
-    "#ffffff",  # pure white
-    "#d4d4d8",  # platinum
-    "#a1a1aa",  # silver
+    "#ef4444",  # primary bright crimson
+    "#b91c1c",  # deep crimson
+    "#e4e4e7",  # crisp off-white contrast
+    "#7f1d1d",  # dark maroon
     "#71717a",  # muted zinc
-    "#3f3f46",  # dark slate
-    "#27272a",  # obsidian charcoal
+    "#450a0a",  # deep ember
 ]
 
 
@@ -99,13 +99,13 @@ def render_stats(total_contribs, pr_count, issue_count, repo_count, best_streak,
     s = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
         '<defs><linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">'
-        '<stop offset="0" stop-color="#111114"/><stop offset="1" stop-color="#070709"/></linearGradient></defs>',
-        f'<rect width="{W}" height="{H}" rx="12" fill="url(#sbg)" stroke="#27272a"/>',
-        '<rect x="24" y="18" width="8" height="8" rx="1.5" fill="#ffffff"/>',
-        f'<text x="39" y="26" font-family="{MONO}" font-size="12" font-weight="700" fill="#ffffff">stats</text>',
+        '<stop offset="0" stop-color="#0d090a"/><stop offset="1" stop-color="#09090b"/></linearGradient></defs>',
+        f'<rect width="{W}" height="{H}" rx="12" fill="url(#sbg)" stroke="#261315"/>',
+        '<rect x="24" y="18" width="8" height="8" rx="1.5" fill="#ef4444"/>',
+        f'<text x="39" y="26" font-family="{MONO}" font-size="12" font-weight="700" fill="#f4f4f5">stats</text>',
         f'<text x="86" y="26" font-family="{MONO}" font-size="11" fill="#71717a">gh api /users/{X(USER)}</text>',
-        '<rect x="570" y="18" width="8" height="8" rx="1.5" fill="#ffffff"/>',
-        f'<text x="585" y="26" font-family="{MONO}" font-size="12" font-weight="700" fill="#ffffff">languages</text>',
+        '<rect x="570" y="18" width="8" height="8" rx="1.5" fill="#ef4444"/>',
+        f'<text x="585" y="26" font-family="{MONO}" font-size="12" font-weight="700" fill="#f4f4f5">languages</text>',
         f'<text x="665" y="26" font-family="{MONO}" font-size="11" fill="#71717a">top repos by code</text>',
     ]
 
@@ -118,7 +118,7 @@ def render_stats(total_contribs, pr_count, issue_count, repo_count, best_streak,
     ]
     vals = [v for _, v in metrics]
     max_v = max(vals + [1])
-    block_shades = ["#27272a", "#3f3f46", "#52525b", "#71717a", "#d4d4d8", "#ffffff"]
+    block_shades = ["#450a0a", "#7f1d1d", "#991b1b", "#b91c1c", "#dc2626", "#ef4444"]
     base_y = 186
     block_w, block_h, gap = 54, 10, 3
 
@@ -147,7 +147,7 @@ def render_stats(total_contribs, pr_count, issue_count, repo_count, best_streak,
             f'<text x="{cx + block_w/2}" y="{base_y + 18}" font-family="{MONO}" font-size="11.5" fill="#71717a" text-anchor="middle">{X(label)}</text>'
         )
 
-    s.append('<line x1="544" y1="24" x2="544" y2="208" stroke="#27272a"/>')
+    s.append('<line x1="544" y1="24" x2="544" y2="208" stroke="#261315"/>')
 
     total_bytes = sum(lang_totals.values()) or 1
     top5 = lang_totals.most_common(5)
@@ -201,14 +201,14 @@ def render_streak(days):
     s = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
         '<defs><linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1">'
-        '<stop offset="0" stop-color="#111114"/><stop offset="1" stop-color="#070709"/></linearGradient></defs>',
-        '<rect x="4" y="11" width="10" height="10" rx="2" fill="#ffffff"/>',
-        f'<text x="22" y="21" font-family="{MONO}" font-size="14" font-weight="700" fill="#ffffff">streak</text>',
+        '<stop offset="0" stop-color="#0d090a"/><stop offset="1" stop-color="#09090b"/></linearGradient></defs>',
+        '<rect x="4" y="11" width="10" height="10" rx="2" fill="#ef4444"/>',
+        f'<text x="22" y="21" font-family="{MONO}" font-size="14" font-weight="700" fill="#f4f4f5">streak</text>',
         f'<text x="980" y="21" font-family="{MONO}" font-size="12" fill="#71717a" text-anchor="end">'
-        f'<tspan fill="#ffffff">{total}</tspan> contributions  ·  '
-        f'<tspan fill="#ffffff">{cur}d</tspan> current  ·  '
-        f'<tspan fill="#ffffff">{best}d</tspan> longest</text>',
-        f'<rect x="0" y="34" width="{W}" height="{H-34}" rx="12" fill="url(#kbg)" stroke="#27272a"/>',
+        f'<tspan fill="#fca5a5">{total}</tspan> contributions  ·  '
+        f'<tspan fill="#fca5a5">{cur}d</tspan> current  ·  '
+        f'<tspan fill="#fca5a5">{best}d</tspan> longest</text>',
+        f'<rect x="0" y="34" width="{W}" height="{H-34}" rx="12" fill="url(#kbg)" stroke="#261315"/>',
     ]
 
     if days:
@@ -249,7 +249,7 @@ def render_streak(days):
                     last_mx = mx
 
     mx_val = max([n for _, n in padded] + [1])
-    shades = ["#141418", "#27272a", "#52525b", "#a1a1aa", "#ffffff"]
+    shades = ["#141418", "#450a0a", "#7f1d1d", "#dc2626", "#ef4444"]
     for i, (d_str, n) in enumerate(padded):
         if not d_str:
             continue
@@ -292,28 +292,28 @@ def render_contrib_anim(days):
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
         "<defs>",
         '<linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">'
-        '<stop offset="0" stop-color="#121215"/><stop offset="1" stop-color="#070709"/></linearGradient>',
+        '<stop offset="0" stop-color="#0e090a"/><stop offset="1" stop-color="#070709"/></linearGradient>',
         '<linearGradient id="barGrad" x1="0" y1="1" x2="0" y2="0">'
-        '<stop offset="0" stop-color="#27272a"/><stop offset=".6" stop-color="#a1a1aa"/><stop offset="1" stop-color="#ffffff"/></linearGradient>',
+        '<stop offset="0" stop-color="#450a0a"/><stop offset=".6" stop-color="#dc2626"/><stop offset="1" stop-color="#fca5a5"/></linearGradient>',
         '<linearGradient id="scanBeam" x1="0" y1="0" x2="1" y2="0">'
-        '<stop offset="0" stop-color="#ffffff" stop-opacity="0"/>'
-        '<stop offset=".5" stop-color="#ffffff" stop-opacity=".11"/>'
-        '<stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>',
+        '<stop offset="0" stop-color="#ef4444" stop-opacity="0"/>'
+        '<stop offset=".5" stop-color="#ef4444" stop-opacity=".14"/>'
+        '<stop offset="1" stop-color="#ef4444" stop-opacity="0"/></linearGradient>',
         f'<clipPath id="cclip"><rect x="0" y="34" width="{W}" height="{H-34}" rx="12"/></clipPath>',
         "</defs>",
-        '<rect x="4" y="11" width="10" height="10" rx="2" fill="#ffffff"/>',
-        f'<text x="22" y="21" font-family="{MONO}" font-size="14" font-weight="700" fill="#ffffff">contributions</text>',
+        '<rect x="4" y="11" width="10" height="10" rx="2" fill="#ef4444"/>',
+        f'<text x="22" y="21" font-family="{MONO}" font-size="14" font-weight="700" fill="#f4f4f5">contributions</text>',
         f'<text x="148" y="21" font-family="{MONO}" font-size="12.5" fill="#71717a">gh contrib --animate</text>',
         f'<text x="980" y="21" font-family="{MONO}" font-size="12" fill="#71717a" text-anchor="end">'
-        f'<tspan fill="#ffffff">{total}</tspan> total  ·  '
-        f'<tspan fill="#ffffff">{active_wks}</tspan> active wks  ·  '
-        f'peak <tspan fill="#ffffff">{max_wk}/wk</tspan></text>',
+        f'<tspan fill="#fca5a5">{total}</tspan> total  ·  '
+        f'<tspan fill="#fca5a5">{active_wks}</tspan> active wks  ·  '
+        f'peak <tspan fill="#ef4444">{max_wk}/wk</tspan></text>',
         f'<g clip-path="url(#cclip)"><rect x="0" y="34" width="{W}" height="{H-34}" fill="url(#cbg)"/>',
         f'<rect x="-120" y="34" width="120" height="{H-34}" fill="url(#scanBeam)">'
         f'<animate attributeName="x" values="-120;{W+120}" dur="4.8s" repeatCount="indefinite"/></rect></g>',
-        f'<rect x="0.5" y="34.5" width="{W-1}" height="{H-35}" rx="11.5" fill="none" stroke="#27272a"/>',
+        f'<rect x="0.5" y="34.5" width="{W-1}" height="{H-35}" rx="11.5" fill="none" stroke="#2d1417"/>',
         f'<text x="34" y="56" font-family="{MONO}" font-size="10.5" fill="#71717a" letter-spacing="1.5">WEEKLY VELOCITY</text>',
-        '<line x1="34" y1="132" x2="966" y2="132" stroke="#27272a"/>',
+        '<line x1="34" y1="132" x2="966" y2="132" stroke="#261315"/>',
     ]
 
     x0, step_x = 56, 17.6
@@ -323,7 +323,7 @@ def render_contrib_anim(days):
         by = 130 - bh
         delay = round(0.018 * col, 3)
         if wsum == 0:
-            s.append(f'<rect x="{bx:.1f}" y="126" width="11" height="4" rx="1.5" fill="#18181b"/>')
+            s.append(f'<rect x="{bx:.1f}" y="126" width="11" height="4" rx="1.5" fill="#181214"/>')
         else:
             s.append(
                 f'<rect x="{bx:.1f}" y="{by}" width="11" height="{bh}" rx="2" fill="url(#barGrad)">'
@@ -333,7 +333,7 @@ def render_contrib_anim(days):
             )
             if wsum >= max_wk * 0.55:
                 s.append(
-                    f'<circle cx="{bx+5.5:.1f}" cy="{by-5}" r="2.2" fill="#ffffff">'
+                    f'<circle cx="{bx+5.5:.1f}" cy="{by-5}" r="2.2" fill="#ef4444">'
                     f'<animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="{delay}s" repeatCount="indefinite"/></circle>'
                 )
 
@@ -344,7 +344,7 @@ def render_contrib_anim(days):
         )
 
     mx_val = max([n for _, n in padded] + [1])
-    shades = ["#141418", "#27272a", "#52525b", "#a1a1aa", "#ffffff"]
+    shades = ["#141418", "#450a0a", "#7f1d1d", "#dc2626", "#ef4444"]
     comet_pts = []
     for i, (d_str, n) in enumerate(padded):
         if not d_str:
@@ -369,9 +369,9 @@ def render_contrib_anim(days):
     if len(comet_pts) >= 4:
         path_d = "M" + " L".join(f"{px:.1f} {py:.1f}" for px, py in comet_pts)
         s.append(
-            f'<path d="{path_d}" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.5" stroke-dasharray="4 4"/>'
-            f'<circle r="4.5" fill="#ffffff"><animateMotion path="{path_d}" dur="6.5s" repeatCount="indefinite"/></circle>'
-            f'<circle r="9" fill="#ffffff" fill-opacity=".22"><animateMotion path="{path_d}" dur="6.5s" repeatCount="indefinite"/></circle>'
+            f'<path d="{path_d}" fill="none" stroke="#ef4444" stroke-opacity=".18" stroke-width="1.5" stroke-dasharray="4 4"/>'
+            f'<circle r="4.5" fill="#fca5a5"><animateMotion path="{path_d}" dur="6.5s" repeatCount="indefinite"/></circle>'
+            f'<circle r="9" fill="#ef4444" fill-opacity=".28"><animateMotion path="{path_d}" dur="6.5s" repeatCount="indefinite"/></circle>'
         )
 
     s.append("</svg>")
