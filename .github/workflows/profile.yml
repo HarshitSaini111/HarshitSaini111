@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/3d-settings.json", ".github/workflows/profile.yml"]
+    paths: ["scripts/**", ".github/workflows/profile.yml"]
 
 permissions:
   contents: write
@@ -16,14 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - name: 3D contribution city
-        uses: yoshi389111/github-profile-3d-contrib@latest
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: .github/3d-settings.json
-      - name: Live stats panel
-        run: python3 scripts/build_hud.py assets/live.svg
+      - name: Build live crimson stats & streak panels
+        run: python3 scripts/build_hud.py assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: ${{ github.repository_owner }}
@@ -31,5 +25,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A profile-3d-contrib assets/live.svg
+          git add -A assets/stats.svg assets/streak.svg
           git diff --staged --quiet || (git commit -m "Refresh live profile stats" && git push)

@@ -1,24 +1,6 @@
-<svg width="1000" height="84" viewBox="0 0 1000 84" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="footerBgMono" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#050505" />
-      <stop offset="50%" stop-color="#0f1018" />
-      <stop offset="100%" stop-color="#050505" />
-    </linearGradient>
-    <linearGradient id="footerBorderMono" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b5cf6" />
-      <stop offset="50%" stop-color="#f472b6" />
-      <stop offset="100%" stop-color="#22d3ee" />
-    </linearGradient>
-  </defs>
-  <rect width="1000" height="84" rx="12" fill="url(#footerBgMono)" stroke="#27272a" stroke-width="1" />
-  <rect x="0" y="0" width="1000" height="2" fill="url(#footerBorderMono)" />
-  <g transform="translate(500, 44)">
-    <text text-anchor="middle" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto" font-size="13" font-weight="500" letter-spacing="2px">
-      ENGINEERED WITH PRECISION, CODE &amp; NEURAL WEIGHTS BY <tspan fill="#c4b5fd" font-weight="700">HARSHIT SAINI</tspan>
-    </text>
-    <text y="20" text-anchor="middle" fill="#52525b" font-family="SF Mono, Monaco, Menlo, Consolas" font-size="10.5">
-      CSE (AI &amp; ML) • FULL-STACK &amp; AI SYSTEMS • 2026
-    </text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 68" width="1000" height="68">
+<rect width="1000" height="68" rx="12" fill="#09090b" stroke="#261315"/>
+<rect x="20" y="29" width="8" height="8" rx="1.5" fill="#ef4444"/>
+<text x="38" y="37" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#d4d4d8">harshit@github:~$ <tspan fill="#71717a">open to AI/ML &amp; full-stack engineering roles</tspan></text>
+<text x="978" y="37" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#f87171" text-anchor="end">harshitsaini1705@gmail.com  ·  @HarshitSaini111</text>
 </svg>
