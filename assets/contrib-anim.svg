@@ -430,5 +430,6 @@
 <rect x="953.6" y="152.0" width="11.5" height="11.5" rx="2.5" fill="#3b1019"/>
 <rect x="953.6" y="166.5" width="11.5" height="11.5" rx="2.5" fill="#3b1019"/>
 <rect x="953.6" y="181.0" width="11.5" height="11.5" rx="2.5" fill="#3b1019"/>
+<rect x="953.6" y="195.5" width="11.5" height="11.5" rx="2.5" fill="#141215"/>
 <path d="M220.2 172.2 L273.0 172.2 L378.6 230.2 L959.4 172.2" fill="none" stroke="#fb7185" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="4 4"/><circle r="4.5" fill="#fecdd3"><animateMotion path="M220.2 172.2 L273.0 172.2 L378.6 230.2 L959.4 172.2" dur="6.5s" repeatCount="indefinite"/></circle><circle r="9" fill="#e11d48" fill-opacity=".22"><animateMotion path="M220.2 172.2 L273.0 172.2 L378.6 230.2 L959.4 172.2" dur="6.5s" repeatCount="indefinite"/></circle>
 </svg>
