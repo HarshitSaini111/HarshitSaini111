@@ -8,7 +8,7 @@
 <rect x="4" y="11" width="10" height="10" rx="2" fill="#e11d48"/>
 <text x="22" y="21" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#f4f4f5">contributions</text>
 <text x="148" y="21" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#71717a">gh contrib --animate</text>
-<text x="980" y="21" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#71717a" text-anchor="end"><tspan fill="#fecdd3">208</tspan> total  ·  <tspan fill="#fecdd3">22</tspan> active wks  ·  peak <tspan fill="#fb7185">65/wk</tspan></text>
+<text x="980" y="21" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#71717a" text-anchor="end"><tspan fill="#fecdd3">210</tspan> total  ·  <tspan fill="#fecdd3">22</tspan> active wks  ·  peak <tspan fill="#fb7185">65/wk</tspan></text>
 <g clip-path="url(#cclip)"><rect x="0" y="34" width="1000" height="242" fill="url(#cbg)"/>
 <rect x="-120" y="34" width="120" height="242" fill="url(#scanBeam)"><animate attributeName="x" values="-120;1120" dur="4.8s" repeatCount="indefinite"/></rect></g>
 <rect x="0.5" y="34.5" width="999" height="241" rx="11.5" fill="none" stroke="#26171b"/>
@@ -66,7 +66,7 @@
 <rect x="918.4" y="94" width="11" height="36" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;36" keyTimes="0;1" begin="0.882s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;94" keyTimes="0;1" begin="0.882s" dur="0.7s" fill="freeze"/></rect>
 <rect x="936.0" y="68" width="11" height="62" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;62" keyTimes="0;1" begin="0.9s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;68" keyTimes="0;1" begin="0.9s" dur="0.7s" fill="freeze"/></rect>
 <circle cx="941.5" cy="63" r="2.2" fill="#fda4af"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="0.9s" repeatCount="indefinite"/></circle>
-<rect x="953.6" y="110" width="11" height="20" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;20" keyTimes="0;1" begin="0.918s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;110" keyTimes="0;1" begin="0.918s" dur="0.7s" fill="freeze"/></rect>
+<rect x="953.6" y="108" width="11" height="22" rx="2" fill="url(#barGrad)"><animate attributeName="height" values="0;22" keyTimes="0;1" begin="0.918s" dur="0.7s" fill="freeze"/><animate attributeName="y" values="130;108" keyTimes="0;1" begin="0.918s" dur="0.7s" fill="freeze"/></rect>
 <text x="44" y="175.5" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717a" text-anchor="end">Mon</text>
 <text x="44" y="204.5" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717a" text-anchor="end">Wed</text>
 <text x="44" y="233.5" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717a" text-anchor="end">Fri</text>
@@ -431,6 +431,7 @@
 <rect x="953.6" y="166.5" width="11.5" height="11.5" rx="2.5" fill="#3b1019"/>
 <rect x="953.6" y="181.0" width="11.5" height="11.5" rx="2.5" fill="#3b1019"/>
 <rect x="953.6" y="195.5" width="11.5" height="11.5" rx="2.5" fill="#3b1019"/>
-<rect x="953.6" y="210.0" width="11.5" height="11.5" rx="2.5" fill="#141215"/>
-<path d="M220.2 172.2 L273.0 172.2 L378.6 230.2 L959.4 172.2 L959.4 201.2" fill="none" stroke="#fb7185" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="4 4"/><circle r="4.5" fill="#fecdd3"><animateMotion path="M220.2 172.2 L273.0 172.2 L378.6 230.2 L959.4 172.2 L959.4 201.2" dur="6.5s" repeatCount="indefinite"/></circle><circle r="9" fill="#e11d48" fill-opacity=".22"><animateMotion path="M220.2 172.2 L273.0 172.2 L378.6 230.2 L959.4 172.2 L959.4 201.2" dur="6.5s" repeatCount="indefinite"/></circle>
+<rect x="953.6" y="210.0" width="11.5" height="11.5" rx="2.5" fill="#3b1019"/>
+<rect x="953.6" y="224.5" width="11.5" height="11.5" rx="2.5" fill="#3b1019"/>
+<path d="M220.2 172.2 L273.0 172.2 L378.6 230.2 L959.4 172.2 L959.4 201.2 L959.4 230.2" fill="none" stroke="#fb7185" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="4 4"/><circle r="4.5" fill="#fecdd3"><animateMotion path="M220.2 172.2 L273.0 172.2 L378.6 230.2 L959.4 172.2 L959.4 201.2 L959.4 230.2" dur="6.5s" repeatCount="indefinite"/></circle><circle r="9" fill="#e11d48" fill-opacity=".22"><animateMotion path="M220.2 172.2 L273.0 172.2 L378.6 230.2 L959.4 172.2 L959.4 201.2 L959.4 230.2" dur="6.5s" repeatCount="indefinite"/></circle>
 </svg>
