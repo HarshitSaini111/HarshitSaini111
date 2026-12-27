@@ -7,6 +7,18 @@
 
   <br/>
 
+  <!-- Merged open-source PRs -->
+  <img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/main/assets/section-merged.svg" width="100%" alt="Merged pull requests" />
+
+| Project | What I fixed | PR |
+| :--- | :--- | :--- |
+| **[Pydantic Monty](https://github.com/pydantic/monty)** | `fromisoformat` now accepts ISO week dates | [#1711](https://github.com/pydantic/monty/pull/1711) |
+| **[Accord Project](https://github.com/accordproject/apap)** | Saving an unchanged template no longer fails with a 409 error | [#499](https://github.com/accordproject/apap/pull/499) |
+| **[Fortran Package Manager](https://github.com/fortran-lang/fpm)** | Builds no longer fail on macOS when no program uses the library | [#1463](https://github.com/fortran-lang/fpm/pull/1463) |
+| **[Fortran Package Manager](https://github.com/fortran-lang/fpm)** | `fpm install` works on macOS when the path has a space | [#1479](https://github.com/fortran-lang/fpm/pull/1479) |
+
+  <br/>
+
   <!-- About: git log --graph -->
   <img src="https://raw.githubusercontent.com/HarshitSaini111/HarshitSaini111/main/assets/about.svg" width="100%" alt="About Harshit Saini — git log --graph" />
 
